@@ -1,0 +1,13 @@
+StudyNest Account Help
+
+Resetting your password
+On the sign-in page, choose "Forgot password" and enter your registered email address. We send a reset link that is valid for 30 minutes.
+
+Changing your email address
+Go to Settings, then Profile, then Email. We send a confirmation code to your new address. Your email is not changed until you enter that code.
+
+Two-factor authentication
+You can turn on two-factor authentication from Settings, then Security. We support authenticator apps. We recommend turning it on for every account.
+
+Deleting your account
+Go to Settings, then Account, then Delete account. Deleting your account removes your profile and progress. This cannot be undone. Cancel any active plan first so that you are not charged again.
